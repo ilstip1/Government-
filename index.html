@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Посольство Ірпінської Громади</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #ffcc00;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        nav {
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: #fff;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            background-color: #ffcc00;
+            color: #222;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: #fff;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        section h2 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #f4f6f9;
+            padding-bottom: 10px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        @media (max-width: 768px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+        .status-badge {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+        }
+        .info-card {
+            background-color: #f8f9fa;
+            border-left: 4px solid #ffcc00;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 0 4px 4px 0;
+        }
+        footer {
+            background-color: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            font-size: 0.9rem;
+            border-top: 4px solid #1e3c72;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ОФІЦІЙНИЙ САЙТ ПОСОЛЬСТВА</h1>
+        <p>Дипломатична місія держави Ірпінська Громада</p>
+    </header>
+
+    <nav>
+        <a href="#main">Головна</a>
+        <a href="#about">Про Громаду</a>
+        <a href="#services">Послуги та Візи</a>
+        <a href="#contacts">Контакти</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="main">
+            <span class="status-badge">АКТИВНА МІСІЯ</span>
+            <h2>Ласкаво просимо</h2>
+            <p>Цей сайт є офіційним інформаційним ресурсом Посольства Ірпінської Громади на території приймаючої держави. Мета нашої місії — зміцнення дипломатичних відносин, розвиток торгівлі, регулювання кордонів та захист інтересів наших громадян за кордоном.</p>
+        </section>
+
+        <section id="about">
+            <h2>Про Ірпінську Громаду</h2>
+            <div class="grid">
+                <div class="info-card">
+                    <h3>Столиця держави</h3>
+                    <p>Місто Ірпінь — величний політичний, економічний та індустріальний центр нашої суверенної країни, що поєднує монументальну архітектуру та передову інфраструктуру.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Економіка та Логістика</h3>
+                    <p>Наша держава активно розвиває транспортні хаби, високотехнологічні агрокомплекси та відому на весь сервер харчову промисловість, включаючи виробництво фірмового шоколаду.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2>Дипломатичні послуги</h2>
+            <p>У посольстві іноземні громадяни та представники інших фракцій можуть оформити наступні документи:</p>
+            <br>
+            <ul>
+                <li><strong>Перепустка на в'їзд:</strong> Обов'язкова для відвідування житлових та промислових зон столиці.</li>
+                <li><strong>Торгова ліцензія:</strong> Дозволяє відкривати магазини та вести комерційну діяльність на ринках Ірпінської Громади.</li>
+                <li><strong>Реєстрація посольств:</strong> Подача заявок на відкриття у відповідь дипломатичних місій у нашій столиці.</li>
+            </ul>
+            <br>
+            <p><em>*Для подачі документів залиште звернення у поштову скриньку біля входу в будівлю Посольства або зв'яжіться з Послом особисто.</em></p>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакти та Прийом</h2>
+            <p><strong>Адреса місії:</strong> Дипломатичний квартал, будівля Посольства Ірпінської Громади.</p>
+            <p><strong>Час прийому громадян:</strong> Під час перебування Посла на сервері.</p>
+            <br>
+            <div class="info-card" style="border-left-color: #1e3c72;">
+                <p><strong>Повідомлення для гравців:</strong> Якщо ви хочете запропонувати альянс, мирний договір або обговорити торгові шляхи, залиште підписану книгу з вашими координатами у Посольстві.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Уряд Ірпінської Громади. Всі права захищені. Створено для MultiCraft.</p>
+    </footer>
+
+</body>
+</html>
